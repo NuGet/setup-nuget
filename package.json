@@ -44,7 +44,7 @@
     "jest-circus": "^30.4.2",
     "js-yaml": "^5.5.0",
     "mode-to-permissions": "0.0.2",
-    "nock": "^15.0.5",
+    "nock": "^15.0.7",
     "prettier": "3.10.1",
     "ts-jest": "^29.4.12",
     "typescript": "^6.0.3"
